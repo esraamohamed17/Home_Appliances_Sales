@@ -2,7 +2,11 @@
 
 An interactive **Power BI** dashboard that analyzes home appliances sales to show which factors drive sales and profit, and how management can make better decisions.
 
-**Presented by:** Esraa Mohamed Ahmed
+**Presented by:** Esraa Mohamed Ahmed 
+![Page 1](Annotation%202026-09-21%20132926.png)
+![Page 2](Annotation%202026-09-21%20133101.png)
+![Page 3](Annotation%202026-09-21%20133159.png)
+![Page 4](Annotation%202026-09-22%20012640.png)
 
 ## 🎯 Objectives
 - Track overall sales and profit performance
